@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Once Upon A Katamari": {
+      "commandName": "Executable",
+      "executablePath": "explorer",
+      "commandLineArgs": "steam://launch/1880620"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OUAKMod", "OUAKMod.csproj", "{2864450B-143E-46F6-9A21-38F9E336B299}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Build and Pack|Any CPU = Build and Pack|Any CPU
+		Build|Any CPU = Build|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2864450B-143E-46F6-9A21-38F9E336B299}.Build and Pack|Any CPU.ActiveCfg = Build and Pack|Any CPU
+		{2864450B-143E-46F6-9A21-38F9E336B299}.Build and Pack|Any CPU.Build.0 = Build and Pack|Any CPU
+		{2864450B-143E-46F6-9A21-38F9E336B299}.Build|Any CPU.ActiveCfg = Build|Any CPU
+		{2864450B-143E-46F6-9A21-38F9E336B299}.Build|Any CPU.Build.0 = Build|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4C8680CD-657B-41EE-A1FE-2863D73F93C2}
+	EndGlobalSection
+EndGlobal
